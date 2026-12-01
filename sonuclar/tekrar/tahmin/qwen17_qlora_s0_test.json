@@ -1,0 +1,5554 @@
+{
+"altin": [
+{
+"id": "56dde1d966d3e219004dad8d",
+"ham": "Rollo",
+"tahmin": "Rollo",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de0daecffd8e1900b4b595",
+"ham": "Drogo",
+"tahmin": "Drogo",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de0daecffd8e1900b4b596",
+"ham": "William Iron Arm",
+"tahmin": "William Iron Arm",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de0f6a4396321400ee257f",
+"ham": "Selçuklu Türkleri",
+"tahmin": "Selçuklu Türkleri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de10b44396321400ee2593",
+"ham": "Afranji",
+"tahmin": "Afranji",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de10b44396321400ee2594",
+"ham": "Oursel",
+"tahmin": "Oursel",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de10b44396321400ee2595",
+"ham": "Ermeni",
+"tahmin": "Ermeni",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56de49564396321400ee277a",
+"ham": "Atlantik",
+"tahmin": "Atlantik",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8094aa6d7ea1400e17391",
+"ham": "1519",
+"tahmin": "1519",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8094aa6d7ea1400e17392",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "56f8094aa6d7ea1400e17393",
+"ham": "erken kısmı",
+"tahmin": "erken kısmı",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8094aa6d7ea1400e17394",
+"ham": "1520",
+"tahmin": "1520",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8094aa6d7ea1400e17395",
+"ham": "Bir Hristiyanın Özgürlüğü Üzerine",
+"tahmin": "Bir Hristiyanın Özgürlüğü Üzerine",
+"em": 0.0,
+"f1": 0.6153846153846153,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f84485aef2371900625f71",
+"ham": "1521 senesinin",
+"tahmin": "1521 senesinin",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f84485aef2371900625f72",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "56f84485aef2371900625f73",
+"ham": "putperestlik",
+"tahmin": "putperestlik",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f84485aef2371900625f74",
+"ham": "Günah Çıkarma Üzerine",
+"tahmin": "Günah Çıkarma Üzerine",
+"em": 0.0,
+"f1": 0.25,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f84485aef2371900625f75",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "56f86e91aef2371900626067",
+"ham": "İncil",
+"tahmin": "İncil",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f86e91aef2371900626068",
+"ham": "İncil",
+"tahmin": "İncil",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f86e91aef2371900626069",
+"ham": "Alman dili ve edebiyatının evrimi",
+"tahmin": "Alman dili ve edebiyatının evrimi",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f86e91aef237190062606a",
+"ham": "Lucas Cranach",
+"tahmin": "Lucas Cranach",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f86e91aef237190062606b",
+"ham": "William Tyndale",
+"tahmin": "William Tyndale",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8720eaef237190062608f",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "56f8720eaef2371900626090",
+"ham": "Lutherci görüşleri",
+"tahmin": "Lutherci görüşleri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8720eaef2371900626091",
+"ham": "\"Ein neues Lied wir heben an\"",
+"tahmin": "\"Ein neues Lied wir heben an\"",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8720eaef2371900626092",
+"ham": "John C. Messenger",
+"tahmin": "John C. Messenger",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8720eaef2371900626093",
+"ham": "John C. Messenger",
+"tahmin": "John C. Messenger",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8ca289b226e1400dd1007",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "56f8ca289b226e1400dd1008",
+"ham": "Almanca",
+"tahmin": "Almanca",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "56f8ca289b226e1400dd1009",
+"ham": "\"Biz dilencileriz\"",
+"tahmin": "\"Biz dilencileriz\"",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570966e0200fba1400367f4f",
+"ham": "DVB",
+"tahmin": "DVB",
+"em": 0.0,
+"f1": 0.4,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570966e0200fba1400367f50",
+"ham": "Dolby Digital",
+"tahmin": "Dolby Digital",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570966e0200fba1400367f51",
+"ham": "MPEG-4",
+"tahmin": "MPEG-4",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570966e0200fba1400367f52",
+"ham": "OpenTV",
+"tahmin": "OpenTV",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570966e0200fba1400367f53",
+"ham": "DVB-S2",
+"tahmin": "DVB-S2",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570967c4ed30961900e840ba",
+"ham": "1998",
+"tahmin": "1998",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570967c4ed30961900e840bb",
+"ham": "Astra 2A",
+"tahmin": "Astra 2A",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570967c4ed30961900e840bc",
+"ham": "Astra 2A",
+"tahmin": "Astra 2A",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570967c4ed30961900e840bd",
+"ham": "yüzlerce",
+"tahmin": "yüzlerce",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "570967c4ed30961900e840be",
+"ham": "28.5Â°E",
+"tahmin": "28.5Â°E",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57096b66200fba1400367fa7",
+"ham": "8 Şubat 2007",
+"tahmin": "8 Şubat 2007",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57096b66200fba1400367fa8",
+"ham": "Mart ayında",
+"tahmin": "Mart ayında",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57096b66200fba1400367fa9",
+"ham": "dijital karasal platform",
+"tahmin": "dijital karasal platform",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57096b66200fba1400367faa",
+"ham": "Virgin Media",
+"tahmin": "Virgin Media",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57096b66200fba1400367fab",
+"ham": "İngiltere Premier League Futbol",
+"tahmin": "İngiltere Premier League Futbol",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097c8fed30961900e841f2",
+"ham": "Sosyal Yardım Nakit Kartı",
+"tahmin": "Sosyal Yardım Nakit Kartı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097c8fed30961900e841f3",
+"ham": "\"temel gereksinimleri\"",
+"tahmin": "\"temel gereksinimleri\"",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097c8fed30961900e841f4",
+"ham": "alkol, tütün ve kumar",
+"tahmin": "alkol, tütün ve kumar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097c8fed30961900e841f5",
+"ham": "Sky TV faturaları",
+"tahmin": "Sky TV faturaları",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097c8fed30961900e841f6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57097d63ed30961900e841fc",
+"ham": "30 milyon £",
+"tahmin": "30 milyon £",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097d63ed30961900e841fd",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57097d63ed30961900e841fe",
+"ham": "Virgin Media",
+"tahmin": "Virgin Media",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097d63ed30961900e841ff",
+"ham": "BSkyB",
+"tahmin": "BSkyB",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57097d63ed30961900e84200",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5725bad5271a42140099d0bd",
+"ham": "6 Ekim 1973",
+"tahmin": "6 Ekim 1973",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bad5271a42140099d0be",
+"ham": "İran",
+"tahmin": "İran",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bad5271a42140099d0bf",
+"ham": "on katı",
+"tahmin": "on katı",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bad5271a42140099d0c0",
+"ham": "İran",
+"tahmin": "İran",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bad5271a42140099d0c1",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726241189a1e219009ac2de",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726241189a1e219009ac2df",
+"ham": "otomobil",
+"tahmin": "otomobil",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726241189a1e219009ac2e0",
+"ham": "Makroekonomik problemler",
+"tahmin": "Makroekonomik problemler",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726241189a1e219009ac2e1",
+"ham": "Kuzey Kutbu",
+"tahmin": "Kuzey Kutbu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726241189a1e219009ac2e2",
+"ham": "beş ila on yıl",
+"tahmin": "beş ila on yıl",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57264d9edd62a815002e80fe",
+"ham": "William E. Simon",
+"tahmin": "William E. Simon",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57264d9edd62a815002e80ff",
+"ham": "1973",
+"tahmin": "1973",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57264d9edd62a815002e8100",
+"ham": "Nixon",
+"tahmin": "Nixon",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57264d9edd62a815002e8101",
+"ham": "%20",
+"tahmin": "%20",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572650325951b619008f6fa9",
+"ham": "Enerji krizi",
+"tahmin": "Enerji krizi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572650325951b619008f6faa",
+"ham": "teknoloji gerçekliklerini",
+"tahmin": "teknoloji gerçekliklerini",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572650325951b619008f6fab",
+"ham": "kongreler ve başkanlar",
+"tahmin": "kongreler ve başkanlar",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572659535951b619008f703f",
+"ham": "1981",
+"tahmin": "1981",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572659535951b619008f7040",
+"ham": "Toyota Corona Mark II",
+"tahmin": "Toyota Corona Mark II",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572659535951b619008f7041",
+"ham": "klima",
+"tahmin": "klima",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572659535951b619008f7042",
+"ham": "Acura",
+"tahmin": "Acura",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725b81b271a42140099d097",
+"ham": "Amazonia veya Amazon Jungle",
+"tahmin": "Amazonia veya Amazon Jungle",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725b81b271a42140099d098",
+"ham": "5.500.000",
+"tahmin": "5.500.000",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725b81b271a42140099d099",
+"ham": "dokuz",
+"tahmin": "dokuz",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725b81b271a42140099d09a",
+"ham": "dokuz",
+"tahmin": "dokuz",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725b81b271a42140099d09b",
+"ham": "yarından fazla",
+"tahmin": "yarından fazla",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "5728349dff5b5019007d9efe",
+"ham": "Amazoneregenwoud",
+"tahmin": "Amazoneregenwoud",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5728349dff5b5019007d9eff",
+"ham": "Amazon yağmur ormanı",
+"tahmin": "Amazon yağmur ormanı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5728349dff5b5019007d9f00",
+"ham": "Brezilya",
+"tahmin": "Brezilya",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5728349dff5b5019007d9f01",
+"ham": "yarından fazla",
+"tahmin": "yarından fazla",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "5728349dff5b5019007d9f02",
+"ham": "390 milyar",
+"tahmin": "390 milyar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729e2316aef0514001550c4",
+"ham": "nemli geniş yapraklı orman",
+"tahmin": "nemli geniş yapraklı orman",
+"em": 0.0,
+"f1": 0.75,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729e2316aef0514001550c5",
+"ham": "7.000.000",
+"tahmin": "7.000.000",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729e2316aef0514001550c6",
+"ham": "dokuz",
+"tahmin": "dokuz",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729e2316aef0514001550c7",
+"ham": "Brezilya",
+"tahmin": "Brezilya",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729e2316aef0514001550c8",
+"ham": "390 milyar",
+"tahmin": "390 milyar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729feaf6aef051400155188",
+"ham": "415.000",
+"tahmin": "415.000",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729feaf6aef051400155189",
+"ham": "587.000",
+"tahmin": "587.000",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729feaf6aef05140015518a",
+"ham": "sığır otlağı",
+"tahmin": "sığır otlağı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729feaf6aef05140015518b",
+"ham": "ikinci",
+"tahmin": "ikinci",
+"em": 0.0,
+"f1": 0.33333333333333337,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729feaf6aef05140015518c",
+"ham": "%91",
+"tahmin": "%91",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a005f1d046914007796b7",
+"ham": "Soya çiftçiler",
+"tahmin": "Soya çiftçiler",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a005f1d046914007796b8",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572a005f1d046914007796b9",
+"ham": "22,392",
+"tahmin": "22,392",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a005f1d046914007796bb",
+"ham": "bir artış",
+"tahmin": "bir artış",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a005f1d046914007796ba",
+"ham": "%18",
+"tahmin": "%18",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a020f6aef051400155198",
+"ham": "biyoçeşitlilik kaybı",
+"tahmin": "biyoçeşitlilik kaybı",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a020f6aef051400155199",
+"ham": "ormanın yok edilmesi",
+"tahmin": "ormanın yok edilmesi",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a020f6aef05140015519a",
+"ham": "karbon",
+"tahmin": "karbon",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a020f6aef05140015519b",
+"ham": "%10",
+"tahmin": "%10",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a020f6aef05140015519c",
+"ham": "1,1 × 1011",
+"tahmin": "1,1 × 1011",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a0bebaf94a219006aa76f",
+"ham": "2010",
+"tahmin": "2010",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a0bebaf94a219006aa770",
+"ham": "1.160.000",
+"tahmin": "1.160.000",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a0bebaf94a219006aa771",
+"ham": "üç",
+"tahmin": "üç",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a0bebaf94a219006aa772",
+"ham": "2005",
+"tahmin": "2005",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572a0bebaf94a219006aa773",
+"ham": "1,5 gigaton",
+"tahmin": "1,5 gigaton",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bae289a1e219009abd90",
+"ham": "on katı",
+"tahmin": "on katı",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bae289a1e219009abd91",
+"ham": "100-150",
+"tahmin": "100-150",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725bae289a1e219009abd92",
+"ham": "25",
+"tahmin": "25",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c337271a42140099d163",
+"ham": "100-150",
+"tahmin": "100-150",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c337271a42140099d164",
+"ham": "tentillalar",
+"tahmin": "tentillalar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c337271a42140099d165",
+"ham": "on katı",
+"tahmin": "on katı",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c337271a42140099d166",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5725c337271a42140099d167",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726400589a1e219009ac5ee",
+"ham": "on katı",
+"tahmin": "on katı",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726400589a1e219009ac5ef",
+"ham": "tentillalar",
+"tahmin": "tentillalar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726400589a1e219009ac5f0",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726400589a1e219009ac5f1",
+"ham": "yapışkan hücreler",
+"tahmin": "yapışkan hücreler",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726400589a1e219009ac5f2",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5725c91e38643c19005acceb",
+"ham": "66 milyon yıl önce",
+"tahmin": "66 milyon yıl önce",
+"em": 0.0,
+"f1": 0.75,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c91e38643c19005accec",
+"ham": "monofiletik",
+"tahmin": "monofiletik",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c91e38643c19005acced",
+"ham": "515 milyon yıl önce",
+"tahmin": "515 milyon yıl önce",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725c91e38643c19005accee",
+"ham": "dokunaçları",
+"tahmin": "dokunaçları",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726449f1125e71900ae1928",
+"ham": "515 milyon yıl önce",
+"tahmin": "515 milyon yıl önce",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726449f1125e71900ae1929",
+"ham": "Kretase-Tersiyer yok oluşu",
+"tahmin": "Kretase-Tersiyer yok oluşu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726449f1125e71900ae192a",
+"ham": "monofiletik",
+"tahmin": "monofiletik",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726449f1125e71900ae192b",
+"ham": "dokunaçları",
+"tahmin": "dokunaçları",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572648e8dd62a815002e8076",
+"ham": "siliya",
+"tahmin": "siliya",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572648e8dd62a815002e8077",
+"ham": "siliya",
+"tahmin": "siliya",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572648e8dd62a815002e8078",
+"ham": "ktene",
+"tahmin": "ktene",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572648e8dd62a815002e8079",
+"ham": "tarak taşıyan",
+"tahmin": "tarak taşıyan",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268da7f1498d1400e8e39c",
+"ham": "yumuşak, jelatinsi bedenleri",
+"tahmin": "yumuşak, jelatinsi bedenleri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268da7f1498d1400e8e39d",
+"ham": "ktenoforu",
+"tahmin": "ktenoforu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268da7f1498d1400e8e39e",
+"ham": "orta Kambriyen",
+"tahmin": "orta Kambriyen",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268da7f1498d1400e8e39f",
+"ham": "505 milyon yıl önceki orta Kambriyen döneminden üç",
+"tahmin": "505 milyon yıl önceki orta Kambriyen döneminden üç",
+"em": 0.0,
+"f1": 0.2222222222222222,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268da7f1498d1400e8e3a0",
+"ham": "dokunaç",
+"tahmin": "dokunaç",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269016708984140094ca41",
+"ham": "Plakozoa",
+"tahmin": "Plakozoa",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269016708984140094ca42",
+"ham": "süngerler",
+"tahmin": "süngerler",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725edfe38643c19005ace9f",
+"ham": "Güneybatı Fresno",
+"tahmin": "Güneybatı Fresno",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725edfe38643c19005acea0",
+"ham": "güneybatı",
+"tahmin": "güneybatı",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725edfe38643c19005acea1",
+"ham": "Afrikalı-Amerikalı",
+"tahmin": "Afrikalı-Amerikalı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725edfe38643c19005acea2",
+"ham": "Hmong veya Laoslu",
+"tahmin": "Hmong veya Laoslu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725edfe38643c19005acea3",
+"ham": "Fresno'nun Batı Yakası",
+"tahmin": "Fresno'nun Batı Yakası",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f00938643c19005aced7",
+"ham": "M. Theo Kearney",
+"tahmin": "M. Theo Kearney",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f00938643c19005aced8",
+"ham": "palmiye",
+"tahmin": "palmiye",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f00938643c19005aced9",
+"ham": "Fresno Caddesi ile Thorne Bulvarı",
+"tahmin": "Fresno Caddesi ile Thorne Bulvarı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f00938643c19005aceda",
+"ham": "Brookhaven",
+"tahmin": "Brookhaven",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f00938643c19005acedb",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5725f8f5ec44d21400f3d7b1",
+"ham": "68.511",
+"tahmin": "68.511",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f8f5ec44d21400f3d7b2",
+"ham": "19,3",
+"tahmin": "19,3",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f8f5ec44d21400f3d7b3",
+"ham": "1.388",
+"tahmin": "1.388",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f8f5ec44d21400f3d7b4",
+"ham": "3,62",
+"tahmin": "3,62",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725f8f5ec44d21400f3d7b5",
+"ham": "3,07",
+"tahmin": "3,07",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fcbe271a42140099d3ad",
+"ham": "Devlet Karayolu 99",
+"tahmin": "Devlet Karayolu 99",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fcbe271a42140099d3ae",
+"ham": "Sierra Otobanı",
+"tahmin": "Sierra Otobanı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fcbe271a42140099d3af",
+"ham": "Eisenhower Otobanı",
+"tahmin": "Eisenhower Otobanı",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fcbe271a42140099d3b0",
+"ham": "batıdan",
+"tahmin": "batıdan",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fe63ec44d21400f3d7dd",
+"ham": "Fresno",
+"tahmin": "Fresno",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fe63ec44d21400f3d7de",
+"ham": "1950'ler",
+"tahmin": "1950'ler",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fe63ec44d21400f3d7df",
+"ham": "DK 99",
+"tahmin": "DK 99",
+"em": 0.0,
+"f1": 0.4,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5725fe63ec44d21400f3d7e0",
+"ham": "hızla yükselen nüfus ve trafik",
+"tahmin": "hızla yükselen nüfus ve trafik",
+"em": 0.0,
+"f1": 0.45454545454545453,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726385e271a42140099d797",
+"ham": "tam adresleme bilgisi",
+"tahmin": "tam adresleme bilgisi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726385e271a42140099d798",
+"ham": "bireysel olarak",
+"tahmin": "bireysel olarak",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726385e271a42140099d799",
+"ham": "hedef adresi, kaynak adresi ve port numarası",
+"tahmin": "hedef adresi, kaynak adresi ve port numarası",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726385e271a42140099d79a",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57263c78ec44d21400f3dc7b",
+"ham": "1969",
+"tahmin": "1969",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263c78ec44d21400f3dc7c",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57263c78ec44d21400f3dc7d",
+"ham": "düzgün teslim",
+"tahmin": "düzgün teslim",
+"em": 0.0,
+"f1": 0.16666666666666669,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263c78ec44d21400f3dc7e",
+"ham": "datagram modeli",
+"tahmin": "datagram modeli",
+"em": 0.0,
+"f1": 0.4,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263ea0271a42140099d7c3",
+"ham": "ağ protokolleri ailesi",
+"tahmin": "ağ protokolleri ailesi",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263ea0271a42140099d7c4",
+"ham": "ağ protokolleri",
+"tahmin": "ağ protokolleri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263ea0271a42140099d7c5",
+"ham": "yedi",
+"tahmin": "yedi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57263ea0271a42140099d7c6",
+"ham": "açık standartlar",
+"tahmin": "açık standartlar",
+"em": 0.0,
+"f1": 0.10526315789473684,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726414e271a42140099d7e5",
+"ham": "kamu üniversitelerinin üçü arasında bilgisayar ağını keşfetme",
+"tahmin": "kamu üniversitelerinin üçü arasında bilgisayar ağını keşfetme",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726414e271a42140099d7e6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726414e271a42140099d7e7",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726472bdd62a815002e8042",
+"ham": "kar amacı gütmeyen bir Amerika Birleşik Devletleri bilgisayar ağ konsorsiyumu",
+"tahmin": "kar amacı gütmeyen bir Amerika Birleşik Devletleri bilgisayar ağ konsorsiyumu",
+"em": 0.0,
+"f1": 0.6,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726472bdd62a815002e8043",
+"ham": "Level 3 Communications",
+"tahmin": "Level 3 Communications",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726472bdd62a815002e8044",
+"ham": "Abilene",
+"tahmin": "Abilene",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726472bdd62a815002e8045",
+"ham": "Level 3 Communications",
+"tahmin": "Level 3 Communications",
+"em": 0.0,
+"f1": 0.33333333333333337,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726472bdd62a815002e8046",
+"ham": "Internet2 Network",
+"tahmin": "Internet2 Network",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726660d5951b619008f71b1",
+"ham": "Pons Aelius",
+"tahmin": "Pons Aelius",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726660d5951b619008f71b2",
+"ham": "Tyne Nehri",
+"tahmin": "Tyne Nehri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726660d5951b619008f71b3",
+"ham": "2.000",
+"tahmin": "2.000",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726660d5951b619008f71b4",
+"ham": "Hadrian Duvarı",
+"tahmin": "Hadrian Duvarı",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726660d5951b619008f71b5",
+"ham": "Pictish",
+"tahmin": "Pictish",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572671e55951b619008f72d7",
+"ham": "Kasap Çarşısı",
+"tahmin": "Kasap Çarşısı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572671e55951b619008f72d8",
+"ham": "1835",
+"tahmin": "1835",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572671e55951b619008f72d9",
+"ham": "2000",
+"tahmin": "2000",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572671e55951b619008f72da",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572671e55951b619008f72db",
+"ham": "İngiliz Mirası",
+"tahmin": "İngiliz Mirası",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726847f708984140094c8ab",
+"ham": "folk-rock",
+"tahmin": "folk-rock",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726847f708984140094c8ac",
+"ham": "1971",
+"tahmin": "1971",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726847f708984140094c8ad",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726847f708984140094c8ae",
+"ham": "Skyclad",
+"tahmin": "Skyclad",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726847f708984140094c8af",
+"ham": "Duran Duran",
+"tahmin": "Duran Duran",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268a8fdd62a815002e88ce",
+"ham": "banliyö ve yer altı",
+"tahmin": "banliyö ve yer altı",
+"em": 0.0,
+"f1": 0.25,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268a8fdd62a815002e88cf",
+"ham": "beş",
+"tahmin": "beş",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268a8fdd62a815002e88d0",
+"ham": "derin seviyelerde",
+"tahmin": "derin seviyelerde",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268a8fdd62a815002e88d1",
+"ham": "bir köprü",
+"tahmin": "bir köprü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57268a8fdd62a815002e88d2",
+"ham": "37 milyondan fazla",
+"tahmin": "37 milyondan fazla",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269698dd62a815002e8a6c",
+"ham": "iki",
+"tahmin": "iki",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269698dd62a815002e8a6d",
+"ham": "Newcastle Üniversitesi",
+"tahmin": "Newcastle Üniversitesi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269698dd62a815002e8a6e",
+"ham": "Sunday Times Yılın Üniversitesi Ödülünü",
+"tahmin": "Sunday Times Yılın Üniversitesi Ödülünü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269698dd62a815002e8a6f",
+"ham": "teknik üniversitelerin yeni üniversitelere dönüşmesi",
+"tahmin": "teknik üniversitelerin yeni üniversitelere dönüşmesi",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57269698dd62a815002e8a70",
+"ham": "Northumbria Üniversitesi",
+"tahmin": "Northumbria Üniversitesi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572734af708984140094dae3",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572734af708984140094dae4",
+"ham": "Troika Design Group",
+"tahmin": "Troika Design Group",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572734af708984140094dae5",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572734af708984140094dae6",
+"ham": "nokta",
+"tahmin": "nokta",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572735a15951b619008f86bf",
+"ham": "Pittard Sullivan",
+"tahmin": "Pittard Sullivan",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572735a15951b619008f86c0",
+"ham": "2015",
+"tahmin": "2015",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572735a15951b619008f86c1",
+"ham": "\"TV'yi seviyoruz\"",
+"tahmin": "\"TV'yi seviyoruz\"",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572735a15951b619008f86c2",
+"ham": "ABC on Demand",
+"tahmin": "ABC on Demand",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f9d708984140094db51",
+"ham": "Robert Kintner",
+"tahmin": "Robert Kintner",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f9d708984140094db52",
+"ham": "DuMont Televizyon Ağı",
+"tahmin": "DuMont Televizyon Ağı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f9d708984140094db53",
+"ham": "ABC-DuMont",
+"tahmin": "ABC-DuMont",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f9d708984140094db54",
+"ham": "5 milyon dolar",
+"tahmin": "5 milyon dolar",
+"em": 0.0,
+"f1": 0.7499999999999999,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572743fb708984140094db93",
+"ham": "1970'ler",
+"tahmin": "1970'ler",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572743fb708984140094db94",
+"ham": "CBS ve NBC",
+"tahmin": "CBS ve NBC",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572743fb708984140094db95",
+"ham": "davranışsal ve demografik veriler",
+"tahmin": "davranışsal ve demografik veriler",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57276166dd62a815002e9bd8",
+"ham": "% 90",
+"tahmin": "% 90",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57276166dd62a815002e9bd9",
+"ham": "Hanedan",
+"tahmin": "Hanedan",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57276166dd62a815002e9bda",
+"ham": "Mork ve Mindy",
+"tahmin": "Mork ve Mindy",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57276166dd62a815002e9bdb",
+"ham": "Alpha Repertory Television Service",
+"tahmin": "Alpha Repertory Television Service",
+"em": 0.0,
+"f1": 0.888888888888889,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726a8d4dd62a815002e8c34",
+"ham": "Kungrat",
+"tahmin": "Kungrat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726a8d4dd62a815002e8c35",
+"ham": "Börte Merkitler",
+"tahmin": "Börte Merkitler",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726a8d4dd62a815002e8c36",
+"ham": "Tuğrul Han",
+"tahmin": "Tuğrul Han",
+"em": 0.0,
+"f1": 0.3636363636363636,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726a8d4dd62a815002e8c37",
+"ham": "Cuci",
+"tahmin": "Cuci",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726a8d4dd62a815002e8c38",
+"ham": "1185",
+"tahmin": "1185",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726acc1f1498d1400e8e6ca",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726acc1f1498d1400e8e6cb",
+"ham": "Kokochu",
+"tahmin": "Kokochu",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726acc1f1498d1400e8e6cc",
+"ham": "1186",
+"tahmin": "1186",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726acc1f1498d1400e8e6cd",
+"ham": "Dalan Balcut Savaşı",
+"tahmin": "Dalan Balcut Savaşı",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726acc1f1498d1400e8e6ce",
+"ham": "Karahıtay",
+"tahmin": "Karahıtay",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273455f1498d1400e8f48c",
+"ham": "Edsen Khoroo",
+"tahmin": "Edsen Khoroo",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273455f1498d1400e8f48d",
+"ham": "Dongshan Dafo Dian",
+"tahmin": "Dongshan Dafo Dian",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273455f1498d1400e8f48e",
+"ham": "Moğolistan",
+"tahmin": "Moğolistan",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273455f1498d1400e8f48f",
+"ham": "1954",
+"tahmin": "1954",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273455f1498d1400e8f490",
+"ham": "Kızıl Muhafızlar",
+"tahmin": "Kızıl Muhafızlar",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273dccdd62a815002e99fa",
+"ham": "Japon",
+"tahmin": "Japon",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273dccdd62a815002e99fb",
+"ham": "Japon",
+"tahmin": "Japon",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273dccdd62a815002e99fc",
+"ham": "Ögeday Han",
+"tahmin": "Ögeday Han",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273dccdd62a815002e99fd",
+"ham": "1279",
+"tahmin": "1279",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572754cd5951b619008f8863",
+"ham": "Hülagü Han",
+"tahmin": "Hülagü Han",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572754cd5951b619008f8864",
+"ham": "Mısır Memlükleri",
+"tahmin": "Mısır Memlükleri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572754cd5951b619008f8865",
+"ham": "Gazan Han",
+"tahmin": "Gazan Han",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572754cd5951b619008f8866",
+"ham": "1237",
+"tahmin": "1237",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572754cd5951b619008f8867",
+"ham": "Novgorod ve Pskov",
+"tahmin": "Novgorod ve Pskov",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726da89dd62a815002e92b2",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726da89dd62a815002e92b3",
+"ham": "Genel Eczacılık Konseyi'",
+"tahmin": "Genel Eczacılık Konseyi'",
+"em": 0.0,
+"f1": 0.7499999999999999,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726da89dd62a815002e92b4",
+"ham": "eczacıların ve eczane teknisyenlerinin uygulamalarını düzenler.",
+"tahmin": "eczacıların ve eczane teknisyenlerinin uygulamalarını düzenler.",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726da89dd62a815002e92b5",
+"ham": "sağlık hizmetleri",
+"tahmin": "sağlık hizmetleri",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726da89dd62a815002e92b6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726ddf6f1498d1400e8ee04",
+"ham": "botanik ve kimya",
+"tahmin": "botanik ve kimya",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726ddf6f1498d1400e8ee05",
+"ham": "Muhammed bin Zekeriyya el-Razi",
+"tahmin": "Muhammed bin Zekeriyya el-Razi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726ddf6f1498d1400e8ee06",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726ddf6f1498d1400e8ee08",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726ddf6f1498d1400e8ee07",
+"ham": "Sodyum karbonat ve potasyum karbonat",
+"tahmin": "Sodyum karbonat ve potasyum karbonat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726e08e5951b619008f810f",
+"ham": "mevzuat",
+"tahmin": "mevzuat",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726e08e5951b619008f8110",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726e08e5951b619008f8111",
+"ham": "otomasyona",
+"tahmin": "otomasyona",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726e08e5951b619008f8112",
+"ham": "hastaların reçeteleri ve hasta güvenliği konuları ile ilgilenirken",
+"tahmin": "hastaların reçeteleri ve hasta güvenliği konuları ile ilgilenirken",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726e08e5951b619008f8113",
+"ham": "dispanser, mevzuatta belirtilen depolama koşulları, zorunlu metinler, araç gereç vb. gereksinimler",
+"tahmin": "dispanser, mevzuatta belirtilen depolama koşulları, zorunlu metinler, araç gereç vb. gereksinimler",
+"em": 0.0,
+"f1": 0.7777777777777778,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726ea985951b619008f8261",
+"ham": "ilac tedavisi gözden geçirme",
+"tahmin": "ilac tedavisi gözden geçirme",
+"em": 0.0,
+"f1": 0.75,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "5726ea985951b619008f8262",
+"ham": "bağımsız işletme sahipleri",
+"tahmin": "bağımsız işletme sahipleri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726ea985951b619008f8263",
+"ham": "Omnicare, Kindred Healthcare ve PharMerica",
+"tahmin": "Omnicare, Kindred Healthcare ve PharMerica",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726ea985951b619008f8264",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5726ea985951b619008f8265",
+"ham": "danışmanlık hizmeti vermektedir",
+"tahmin": "danışmanlık hizmeti vermektedir",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726f48df1498d1400e8f0da",
+"ham": "doktorlardan ayrı olarak",
+"tahmin": "doktorlardan ayrı olarak",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726f48df1498d1400e8f0db",
+"ham": "eczacılar",
+"tahmin": "eczacılar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726f48df1498d1400e8f0dc",
+"ham": "Amerikan Tabipler Birliği",
+"tahmin": "Amerikan Tabipler Birliği",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726f48df1498d1400e8f0dd",
+"ham": "%7 ila 10",
+"tahmin": "%7 ila 10",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5726f48df1498d1400e8f0de",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57273a465951b619008f86ff",
+"ham": "İnşaat",
+"tahmin": "İnşaat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273a465951b619008f8700",
+"ham": "İmalat",
+"tahmin": "İmalat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273a465951b619008f8701",
+"ham": "%6-9",
+"tahmin": "%6-9",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273a465951b619008f8702",
+"ham": "planlama, tasarım ve sermaye",
+"tahmin": "planlama, tasarım ve sermaye",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "57273a465951b619008f8703",
+"ham": "belirli bir müşteri",
+"tahmin": "belirli bir müşteri",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273e50dd62a815002e9a02",
+"ham": "bir ticaret dergisi",
+"tahmin": "bir ticaret dergisi",
+"em": 0.0,
+"f1": 0.4444444444444444,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273e50dd62a815002e9a03",
+"ham": "Engineering News-Record(ENR)",
+"tahmin": "Engineering News-Record(ENR)",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273e50dd62a815002e9a04",
+"ham": "2014",
+"tahmin": "2014",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273e50dd62a815002e9a05",
+"ham": "atık, tehlikeli atıklar ve su",
+"tahmin": "atık, tehlikeli atıklar ve su",
+"em": 0.0,
+"f1": 0.9090909090909091,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f27dd62a815002e9a0a",
+"ham": "bina inşaatı, ağır büyük inşaat ve inşaat mühendisliği yapımı",
+"tahmin": "bina inşaatı, ağır büyük inşaat ve inşaat mühendisliği yapımı",
+"em": 0.0,
+"f1": 0.8181818181818181,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f27dd62a815002e9a0b",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57273f27dd62a815002e9a0c",
+"ham": "Standart Endüstriyel Sınıflandırma ve daha yeni olan Kuzey Amerika Endüstri Sınıflandırma Sistemi",
+"tahmin": "Standart Endüstriyel Sınıflandırma ve daha yeni olan Kuzey Amerika Endüstri Sınıflandırma Sistemi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57273f27dd62a815002e9a0d",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57274e0d708984140094dbe5",
+"ham": "uzmanlık alanları",
+"tahmin": "uzmanlık alanları",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274e0d708984140094dbe6",
+"ham": "başlı başına ayrı şirketler",
+"tahmin": "başlı başına ayrı şirketler",
+"em": 0.0,
+"f1": 0.75,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274e0d708984140094dbe7",
+"ham": "tek noktadan alışveriş",
+"tahmin": "tek noktadan alışveriş",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274e0d708984140094dbe8",
+"ham": "“Tasarla inşa et”",
+"tahmin": "“Tasarla inşa et”",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572750e8dd62a815002e9af0",
+"ham": "imar ve yapı kural gereklilikleri",
+"tahmin": "imar ve yapı kural gereklilikleri",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572750e8dd62a815002e9af1",
+"ham": "Mal sahibi",
+"tahmin": "Mal sahibi",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572750e8dd62a815002e9af2",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572750e8dd62a815002e9af3",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572750e8dd62a815002e9af4",
+"ham": "bir avukat",
+"tahmin": "bir avukat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274b35f1498d1400e8f5d4",
+"ham": "Ergänzungsschulen",
+"tahmin": "Ergänzungsschulen",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274b35f1498d1400e8f5d5",
+"ham": "meslek okulları",
+"tahmin": "meslek okulları",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274b35f1498d1400e8f5d6",
+"ham": "öğrenim ücretleri",
+"tahmin": "öğrenim ücretleri",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274b35f1498d1400e8f5d7",
+"ham": "dini",
+"tahmin": "dini",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274beff1498d1400e8f5e4",
+"ham": "bağımsız okul",
+"tahmin": "bağımsız okul",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274beff1498d1400e8f5e5",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57274beff1498d1400e8f5e6",
+"ham": "30",
+"tahmin": "30",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57274beff1498d1400e8f5e7",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5727515f708984140094dc11",
+"ham": "Güney Afrika Okulları Yasası",
+"tahmin": "Güney Afrika Okulları Yasası",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727515f708984140094dc12",
+"ham": "1996",
+"tahmin": "1996",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727515f708984140094dc13",
+"ham": "bağımsız",
+"tahmin": "bağımsız",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727515f708984140094dc14",
+"ham": "geleneksel özel okulları",
+"tahmin": "geleneksel özel okulları",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727515f708984140094dc15",
+"ham": "on dokuzuncu",
+"tahmin": "on dokuzuncu",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57275409708984140094dc35",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57275409708984140094dc36",
+"ham": "daha iyi",
+"tahmin": "daha iyi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57275409708984140094dc37",
+"ham": "çok daha yüksek",
+"tahmin": "çok daha yüksek",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572757bef1498d1400e8f690",
+"ham": "Brown v. Topeka Eğitim Kurulu",
+"tahmin": "Brown v. Topeka Eğitim Kurulu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572757bef1498d1400e8f691",
+"ham": "ayırma akademileri",
+"tahmin": "ayırma akademileri",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572757bef1498d1400e8f692",
+"ham": "Güney ABD",
+"tahmin": "Güney ABD",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572757bef1498d1400e8f693",
+"ham": "Afrikalı-Amerikalı",
+"tahmin": "Afrikalı-Amerikalı",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572757bef1498d1400e8f694",
+"ham": "Afrikalı-Amerikalı",
+"tahmin": "Afrikalı-Amerikalı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727aec03acd2414000de991",
+"ham": "Boston",
+"tahmin": "Boston",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727aec03acd2414000de992",
+"ham": "37.6 milyar dolar",
+"tahmin": "37.6 milyar dolar",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727aec03acd2414000de993",
+"ham": "Charles Nehri",
+"tahmin": "Charles Nehri",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727aec03acd2414000de994",
+"ham": "on bir ayrı",
+"tahmin": "on bir ayrı",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727aec03acd2414000de995",
+"ham": "Harvard Yard",
+"tahmin": "Harvard Yard",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cc15ff5b5019007d9576",
+"ham": "Allston",
+"tahmin": "Allston",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cc15ff5b5019007d9577",
+"ham": "John W. Weeks Köprüsü",
+"tahmin": "John W. Weeks Köprüsü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cc15ff5b5019007d9578",
+"ham": "Longwood Tıp ve Akademik Alanı",
+"tahmin": "Longwood Tıp ve Akademik Alanı",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d0f73acd2414000ded13",
+"ham": "1980'lerin, sonları",
+"tahmin": "1980'lerin, sonları",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d0f73acd2414000ded14",
+"ham": "Duke Kent-Brown",
+"tahmin": "Duke Kent-Brown",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d0f73acd2414000ded15",
+"ham": "230 milyon",
+"tahmin": "230 milyon",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d1c93acd2414000ded3f",
+"ham": "%5,3",
+"tahmin": "%5,3",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d1c93acd2414000ded40",
+"ham": "2007",
+"tahmin": "2007",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727d1c93acd2414000ded41",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5727d1c93acd2414000ded42",
+"ham": "2016",
+"tahmin": "2016",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727de862ca10214002d9860",
+"ham": "Ban Ki-moon",
+"tahmin": "Ban Ki-moon",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727de862ca10214002d9861",
+"ham": "Juan Manuel Santos",
+"tahmin": "Juan Manuel Santos",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727de862ca10214002d9862",
+"ham": "José María Figueres",
+"tahmin": "José María Figueres",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727de862ca10214002d9863",
+"ham": "Benazir Butto",
+"tahmin": "Benazir Butto",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727c94bff5b5019007d954a",
+"ham": "Jacksonville",
+"tahmin": "Jacksonville",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727c94bff5b5019007d954b",
+"ham": "1,345,596",
+"tahmin": "1,345,596",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727c94bff5b5019007d954c",
+"ham": "12.",
+"tahmin": "12.",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727c94bff5b5019007d954d",
+"ham": "Duval Vilayet",
+"tahmin": "Duval Vilayet",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727c94bff5b5019007d954e",
+"ham": "1968",
+"tahmin": "1968",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cb4b2ca10214002d9676",
+"ham": "St. Johns Nehri",
+"tahmin": "St. Johns Nehri",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cb4b2ca10214002d9677",
+"ham": "340 mil",
+"tahmin": "340 mil",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cb4b2ca10214002d9678",
+"ham": "Fort Caroline",
+"tahmin": "Fort Caroline",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cb4b2ca10214002d9679",
+"ham": "Timucua",
+"tahmin": "Timucua",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727cb4b2ca10214002d967a",
+"ham": "Andrew Jackson",
+"tahmin": "Andrew Jackson",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280fd3ff5b5019007d9c26",
+"ham": "Jean Ribault",
+"tahmin": "Jean Ribault",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280fd3ff5b5019007d9c27",
+"ham": "Fransa",
+"tahmin": "Fransa",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280fd3ff5b5019007d9c28",
+"ham": "İspanyol gücü",
+"tahmin": "İspanyol gücü",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280fd3ff5b5019007d9c29",
+"ham": "San Mateo",
+"tahmin": "San Mateo",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280fd3ff5b5019007d9c2a",
+"ham": "St. Johns Nehri",
+"tahmin": "St. Johns Nehri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281ab63acd2414000df493",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57281ab63acd2414000df494",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57281ab63acd2414000df495",
+"ham": "beyaz uçuş",
+"tahmin": "beyaz uçuş",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281ab63acd2414000df496",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57281ab63acd2414000df497",
+"ham": "II. Dünya Savaşı",
+"tahmin": "II. Dünya Savaşı",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572824f13acd2414000df58f",
+"ham": "Dora kasırgası",
+"tahmin": "Dora kasırgası",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572824f13acd2414000df590",
+"ham": "110 mph",
+"tahmin": "110 mph",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572824f13acd2414000df591",
+"ham": "Tropik Fırtına Berly",
+"tahmin": "Tropik Fırtına Berly",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572824f13acd2414000df592",
+"ham": "Saffir-Simpson Skalası",
+"tahmin": "Saffir-Simpson Skalası",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572824f13acd2414000df593",
+"ham": "2008",
+"tahmin": "2008",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727f3193acd2414000df0a5",
+"ham": "nadiren yalnız",
+"tahmin": "nadiren yalnız",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727f3193acd2414000df0a6",
+"ham": "Üstat",
+"tahmin": "Üstat",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727f3193acd2414000df0a7",
+"ham": "yeni bir görünüm ve kişilik alarak yeniden canlanabilme",
+"tahmin": "yeni bir görünüm ve kişilik alarak yeniden canlanabilme",
+"em": 0.0,
+"f1": 0.4,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727f3193acd2414000df0a8",
+"ham": "Dalekekler, Siberadam ve başka bir hain Zaman Lordu",
+"tahmin": "Dalekekler, Siberadam ve başka bir hain Zaman Lordu",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5727f3193acd2414000df0a9",
+"ham": "Zaman Efendisi",
+"tahmin": "Zaman Efendisi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280f0d3acd2414000df35b",
+"ham": "Doğaüstü bir Çocuk",
+"tahmin": "Doğaüstü bir Çocuk",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280f0d3acd2414000df35c",
+"ham": "Susan Foreman",
+"tahmin": "Susan Foreman",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280f0d3acd2414000df35d",
+"ham": "2005",
+"tahmin": "2005",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280f0d3acd2414000df35e",
+"ham": "tahrip edildiğini",
+"tahmin": "tahrip edildiğini",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57280f0d3acd2414000df35f",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572811434b864d190016438c",
+"ham": "birincil",
+"tahmin": "birincil",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572811434b864d190016438d",
+"ham": "Mickey Smith (Noel Clarke) ve Jack Harkness (John Barrowman) ile Rose Tyler (Billie Piper)",
+"tahmin": "Mickey Smith (Noel Clarke) ve Jack Harkness (John Barrowman) ile Rose Tyler (Billie Piper)",
+"em": 0.0,
+"f1": 0.782608695652174,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572811434b864d190016438e",
+"ham": "Onbirinci Doktor",
+"tahmin": "Onbirinci Doktor",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572811434b864d190016438f",
+"ham": "Pearl Mackie",
+"tahmin": "Pearl Mackie",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572811434b864d1900164390",
+"ham": "Catherine Tate",
+"tahmin": "Catherine Tate",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281a952ca10214002d9dea",
+"ham": "Dudley Simpson",
+"tahmin": "Dudley Simpson",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281a952ca10214002d9deb",
+"ham": "Doktor Kim Puanı Devlerin Gezegeni",
+"tahmin": "Doktor Kim Puanı Devlerin Gezegeni",
+"em": 0.0,
+"f1": 0.5714285714285715,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281a952ca10214002d9dec",
+"ham": "1960'lı ve 1970'li",
+"tahmin": "1960'lı ve 1970'li",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281a952ca10214002d9ded",
+"ham": "1979",
+"tahmin": "1979",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57281a952ca10214002d9dee",
+"ham": "The Talons of Weng-Chiang",
+"tahmin": "The Talons of Weng-Chiang",
+"em": 0.0,
+"f1": 0.9090909090909091,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572828383acd2414000df5c3",
+"ham": "Trevor Martin",
+"tahmin": "Trevor Martin",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572828383acd2414000df5c4",
+"ham": "Jon Pertwee ve Colin Baker",
+"tahmin": "Jon Pertwee ve Colin Baker",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572828383acd2414000df5c5",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572828383acd2414000df5c6",
+"ham": "Dalekler ve Doktor Kim",
+"tahmin": "Dalekler ve Doktor Kim",
+"em": 0.0,
+"f1": 0.5714285714285715,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572828383acd2414000df5c7",
+"ham": "David Banks",
+"tahmin": "David Banks",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284b904b864d19001648e2",
+"ham": "Ana Avlular",
+"tahmin": "Ana Avlular",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284b904b864d19001648e3",
+"ham": "altı",
+"tahmin": "altı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284b904b864d19001648e4",
+"ham": "Oxford Üniversitesi enstitülerinden",
+"tahmin": "Oxford Üniversitesi enstitülerinden",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284b904b864d19001648e5",
+"ham": "Magdalen Kulesi",
+"tahmin": "Magdalen Kulesi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284b904b864d19001648e6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57284d484b864d1900164900",
+"ham": "1940lardan",
+"tahmin": "1940lardan",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284d484b864d1900164901",
+"ham": "Eero Saarinen",
+"tahmin": "Eero Saarinen",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284d484b864d1900164902",
+"ham": "Sosyal Hizmet Okulu İdaresi",
+"tahmin": "Sosyal Hizmet Okulu İdaresi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284d484b864d1900164903",
+"ham": "Sosyal Hizmet Okulu",
+"tahmin": "Sosyal Hizmet Okulu",
+"em": 0.0,
+"f1": 0.2222222222222222,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57284d484b864d1900164904",
+"ham": "2003",
+"tahmin": "2003",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572855973acd2414000df925",
+"ham": "Chicago Üniversitesi Laboratuvar Okulları",
+"tahmin": "Chicago Üniversitesi Laboratuvar Okulları",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572855973acd2414000df926",
+"ham": "Sonia Shankman Ortojenik Okulu",
+"tahmin": "Sonia Shankman Ortojenik Okulu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572855973acd2414000df927",
+"ham": "dört",
+"tahmin": "dört",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572855973acd2414000df928",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572855973acd2414000df929",
+"ham": "Chicago Üniversitesi kampüsünde",
+"tahmin": "Chicago Üniversitesi kampüsünde",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57286951ff5b5019007da20e",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57286951ff5b5019007da20f",
+"ham": "Larry Ellison",
+"tahmin": "Larry Ellison",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57286951ff5b5019007da210",
+"ham": "Larry Ellison",
+"tahmin": "Larry Ellison",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57286951ff5b5019007da211",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57286951ff5b5019007da212",
+"ham": "James O. Mckinsey",
+"tahmin": "James O. Mckinsey",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572870b2ff5b5019007da222",
+"ham": "Paul Samuelson",
+"tahmin": "Paul Samuelson",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572870b2ff5b5019007da223",
+"ham": "Milton Friedman",
+"tahmin": "Milton Friedman",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572870b2ff5b5019007da224",
+"ham": "Paul Samuelson",
+"tahmin": "Paul Samuelson",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572870b2ff5b5019007da225",
+"ham": "Eugene Fama",
+"tahmin": "Eugene Fama",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290b21af94a219006a9fcf",
+"ham": "27/100",
+"tahmin": "27/100",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290b21af94a219006a9fd0",
+"ham": "yolsuzluk",
+"tahmin": "yolsuzluk",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290b21af94a219006a9fd1",
+"ham": "139.",
+"tahmin": "139.",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290b21af94a219006a9fd2",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57290ee2af94a219006a9fff",
+"ham": "28 Şubat 2008",
+"tahmin": "28 Şubat 2008",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290ee2af94a219006aa000",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57290ee2af94a219006aa001",
+"ham": "PNU ve ODM kampları",
+"tahmin": "PNU ve ODM kampları",
+"em": 0.0,
+"f1": 0.75,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290ee2af94a219006aa002",
+"ham": "her ikisi",
+"tahmin": "her ikisi",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57290ee2af94a219006aa003",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572914f46aef051400154a46",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572914f46aef051400154a47",
+"ham": "Barack Obama",
+"tahmin": "Barack Obama",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572914f46aef051400154a48",
+"ham": "Çin",
+"tahmin": "Çin",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572914f46aef051400154a49",
+"ham": "Temmuz 2015",
+"tahmin": "Temmuz 2015",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572920d73f37b31900478055",
+"ham": "tarım alanları",
+"tahmin": "tarım alanları",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "572920d73f37b31900478056",
+"ham": "%30",
+"tahmin": "%30",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572920d73f37b31900478057",
+"ham": "9–18",
+"tahmin": "9–18",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572920d73f37b31900478058",
+"ham": "fakirlik, eğitime erişimin eksik olması ve zayıf devlet kurumları",
+"tahmin": "fakirlik, eğitime erişimin eksik olması ve zayıf devlet kurumları",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729281baf94a219006aa11f",
+"ham": "sporlarda",
+"tahmin": "sporlarda",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729281baf94a219006aa120",
+"ham": "orta mesafe ve uzun mesafe atletizm",
+"tahmin": "orta mesafe ve uzun mesafe atletizm",
+"em": 0.0,
+"f1": 0.7692307692307692,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729281baf94a219006aa121",
+"ham": "Kenya",
+"tahmin": "Kenya",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729281baf94a219006aa122",
+"ham": "Fas ve Etiyopya",
+"tahmin": "Fas ve Etiyopya",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293bc91d0469140077919b",
+"ham": "Hoesung Lee",
+"tahmin": "Hoesung Lee",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293bc91d0469140077919c",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57293bc91d0469140077919d",
+"ham": "İsmail El Gizouli",
+"tahmin": "İsmail El Gizouli",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293bc91d0469140077919e",
+"ham": "Rajendra K. Pachauri",
+"tahmin": "Rajendra K. Pachauri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293bc91d0469140077919f",
+"ham": "2015",
+"tahmin": "2015",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293e221d046914007791d5",
+"ham": "emisyonların",
+"tahmin": "emisyonların",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293e221d046914007791d6",
+"ham": "insan etkinliğinden kaynaklı emisyonlar",
+"tahmin": "insan etkinliğinden kaynaklı emisyonlar",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293e221d046914007791d7",
+"ham": "yarısından fazla",
+"tahmin": "yarısından fazla",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57293e221d046914007791d8",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57293e221d046914007791d9",
+"ham": "0.3 ila 0.6 °C",
+"tahmin": "0.3 ila 0.6 °C",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572940973f37b319004781a5",
+"ham": "tarih",
+"tahmin": "tarih",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572940973f37b319004781a6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572940973f37b319004781a7",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572940973f37b319004781a8",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57294209af94a219006aa201",
+"ham": "1999",
+"tahmin": "1999",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57294209af94a219006aa202",
+"ham": "Michael E. Mann, Raymond S. Bradley ve Malcom K. Hughes",
+"tahmin": "Michael E. Mann, Raymond S. Bradley ve Malcom K. Hughes",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57294209af94a219006aa203",
+"ham": "\"hokey sopası grafiği\"",
+"tahmin": "\"hokey sopası grafiği\"",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57294209af94a219006aa204",
+"ham": "Jones et al. ve Briffa",
+"tahmin": "Jones et al. ve Briffa",
+"em": 0.0,
+"f1": 0.5263157894736842,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57294e6b1d04691400779275",
+"ham": "Montreal Protokolü",
+"tahmin": "Montreal Protokolü",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57294e6b1d04691400779276",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57294e6b1d04691400779277",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572957ad1d046914007792d9",
+"ham": "ökaryot",
+"tahmin": "ökaryot",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572957ad1d046914007792da",
+"ham": "bir milyar yıl önce",
+"tahmin": "bir milyar yıl önce",
+"em": 0.0,
+"f1": 0.888888888888889,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572957ad1d046914007792db",
+"ham": "en içteki iki adet çift tabakalı lipid zar",
+"tahmin": "en içteki iki adet çift tabakalı lipid zar",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572957ad1d046914007792dc",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572957ad1d046914007792dd",
+"ham": "genlerinin çoğu kaybolmuş ya da konak çekirdeğine aktarılmıştır",
+"tahmin": "genlerinin çoğu kaybolmuş ya da konak çekirdeğine aktarılmıştır",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729582b1d046914007792e3",
+"ham": "kloroplast",
+"tahmin": "kloroplast",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729582b1d046914007792e4",
+"ham": "üç",
+"tahmin": "üç",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729582b1d046914007792e5",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5729582b1d046914007792e6",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5729582b1d046914007792e7",
+"ham": "yeşil kloroplast soyu",
+"tahmin": "yeşil kloroplast soyu",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572968cf1d046914007793cb",
+"ham": "ctDNA veya cp DNA",
+"tahmin": "ctDNA veya cp DNA",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572968cf1d046914007793cc",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572968cf1d046914007793cd",
+"ham": "1962",
+"tahmin": "1962",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572968cf1d046914007793ce",
+"ham": "1986",
+"tahmin": "1986",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572968cf1d046914007793cf",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57296b151d046914007793f1",
+"ham": "eski konağın çekirdeğine bağışladığı genler",
+"tahmin": "eski konağın çekirdeğine bağışladığı genler",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296b151d046914007793f2",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57296b151d046914007793f3",
+"ham": "kırmızı alg kökenli",
+"tahmin": "kırmızı alg kökenli",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296b151d046914007793f4",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57296d1b1d0469140077940d",
+"ham": "çift bir zarla çevrelendiği",
+"tahmin": "çift bir zarla çevrelendiği",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296d1b1d0469140077940e",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57296d1b1d0469140077940f",
+"ham": "homolog",
+"tahmin": "homolog",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296d571d04691400779413",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57296d571d04691400779414",
+"ham": "bileşik sayı",
+"tahmin": "bileşik sayı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296d571d04691400779415",
+"ham": "Aritmetiğin temel teoremi",
+"tahmin": "Aritmetiğin temel teoremi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296d571d04691400779416",
+"ham": "asal sayılar",
+"tahmin": "asal sayılar",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296d571d04691400779417",
+"ham": "1",
+"tahmin": "1",
+"em": 0.0,
+"f1": 0.16666666666666669,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296f293f37b319004783a3",
+"ham": "asallık",
+"tahmin": "asallık",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296f293f37b319004783a4",
+"ham": "deneme bölünmesi",
+"tahmin": "deneme bölünmesi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296f293f37b319004783a5",
+"ham": "Miller-Rabin asallık testi",
+"tahmin": "Miller-Rabin asallık testi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296f293f37b319004783a6",
+"ham": "Miller-Rabin asallık testi",
+"tahmin": "Miller-Rabin asallık testi",
+"em": 0.0,
+"f1": 0.28571428571428575,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57296f293f37b319004783a7",
+"ham": "22.338.618",
+"tahmin": "22.338.618",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572991943f37b319004784a1",
+"ham": "ikiz asal konjonktürü",
+"tahmin": "ikiz asal konjonktürü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572991943f37b319004784a2",
+"ham": "iki farka sahip asal sayı çiftleri",
+"tahmin": "iki farka sahip asal sayı çiftleri",
+"em": 0.0,
+"f1": 0.8333333333333334,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "572991943f37b319004784a3",
+"ham": "Polignac konjonktürü",
+"tahmin": "Polignac konjonktürü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572991943f37b319004784a4",
+"ham": "n2 + 1",
+"tahmin": "n2 + 1",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572991943f37b319004784a5",
+"ham": "Brocard konjonktürü",
+"tahmin": "Brocard konjonktürü",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57299a6f6aef051400155016",
+"ham": "minimalite veya ayrışmazlık",
+"tahmin": "minimalite veya ayrışmazlık",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57299a6f6aef051400155017",
+"ham": "en küçük",
+"tahmin": "en küçük",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57299a6f6aef051400155019",
+"ham": "asal düğümler",
+"tahmin": "asal düğümler",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57299a6f6aef05140015501a",
+"ham": "asal bileşenlerine ayrıştırılması",
+"tahmin": "asal bileşenlerine ayrıştırılması",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57299a6f6aef051400155018",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5729a26d6aef05140015505a",
+"ham": "küçülür",
+"tahmin": "küçülür",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "5729a26d6aef05140015505b",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5729a26d6aef05140015505c",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "5729a26d6aef05140015505d",
+"ham": "yerel-küresel",
+"tahmin": "yerel-küresel",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572f6a0ba23a5019007fc5eb",
+"ham": "Orta Ren",
+"tahmin": "Orta Ren",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572f6a0ba23a5019007fc5ec",
+"ham": "Ren Vadisi",
+"tahmin": "Ren Vadisi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572f6a0ba23a5019007fc5ed",
+"ham": "erozyon",
+"tahmin": "erozyon",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572f6a0ba23a5019007fc5ee",
+"ham": "Romantik Ren",
+"tahmin": "Romantik Ren",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff12e04bcaa1900d76eff",
+"ham": "Orta Ren",
+"tahmin": "Orta Ren",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff12e04bcaa1900d76f00",
+"ham": "Ren Vadisi",
+"tahmin": "Ren Vadisi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff12e04bcaa1900d76f02",
+"ham": "kale ve üzüm bağı",
+"tahmin": "kale ve üzüm bağı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff12e04bcaa1900d76f03",
+"ham": "Romantik Ren",
+"tahmin": "Romantik Ren",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff673b2c2fd1400568669",
+"ham": "Rhine-Meuse Deltası",
+"tahmin": "Rhine-Meuse Deltası",
+"em": 0.0,
+"f1": 0.8,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff673b2c2fd140056866a",
+"ham": "Millingen aan de Rijn",
+"tahmin": "Millingen aan de Rijn",
+"em": 0.0,
+"f1": 0.888888888888889,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff673b2c2fd140056866b",
+"ham": "Ren Deltası",
+"tahmin": "Ren Deltası",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffd75b2c2fd14005686e5",
+"ham": "74.000 yıl",
+"tahmin": "74.000 yıl",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffd75b2c2fd14005686e6",
+"ham": "~11.600 yıl GÖ",
+"tahmin": "~11.600 yıl GÖ",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffd75b2c2fd14005686e7",
+"ham": "batıya",
+"tahmin": "batıya",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffd75b2c2fd14005686e8",
+"ham": "120 m",
+"tahmin": "120 m",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffd75b2c2fd14005686e9",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572fffb404bcaa1900d76fef",
+"ham": "22.000 yıl önce",
+"tahmin": "22.000 yıl önce",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572fffb404bcaa1900d76ff0",
+"ham": "erime",
+"tahmin": "erime",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572fffb404bcaa1900d76ff1",
+"ham": "okyanus su seviyeleri",
+"tahmin": "okyanus su seviyeleri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572fffb404bcaa1900d76ff2",
+"ham": "13.000 yıl önce",
+"tahmin": "13.000 yıl önce",
+"em": 0.0,
+"f1": 0.8571428571428571,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572fffb404bcaa1900d76ff3",
+"ham": "13.000 yıl önce",
+"tahmin": "13.000 yıl önce",
+"em": 0.0,
+"f1": 0.3333333333333333,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57300a9a04bcaa1900d77063",
+"ham": "I. Dünya Savaşı’nın sonu",
+"tahmin": "I. Dünya Savaşı’nın sonu",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57300a9a04bcaa1900d77064",
+"ham": "1930",
+"tahmin": "1930",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57300a9a04bcaa1900d77065",
+"ham": "Alman ordusu",
+"tahmin": "Alman ordusu",
+"em": 0.0,
+"f1": 0.5,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57300a9a04bcaa1900d77066",
+"ham": "Adolf Hitler’in iktidara yükselme",
+"tahmin": "Adolf Hitler’in iktidara yükselme",
+"em": 0.0,
+"f1": 0.8000000000000002,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57300a9a04bcaa1900d77067",
+"ham": "1936",
+"tahmin": "1936",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff932a23a5019007fcbd5",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572ff932a23a5019007fcbd6",
+"ham": "İslam inancı",
+"tahmin": "İslam inancı",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff932a23a5019007fcbd7",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "572ff932a23a5019007fcbd8",
+"ham": "dini politikadan",
+"tahmin": "dini politikadan",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ff932a23a5019007fcbd9",
+"ham": "dini politikada",
+"tahmin": "dini politikada",
+"em": 0.0,
+"f1": 0.4,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffe6fb2c2fd14005686ef",
+"ham": "İslamcı",
+"tahmin": "İslamcı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffe6fb2c2fd14005686f2",
+"ham": "hıtabet",
+"tahmin": "hıtabet",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "572ffe6fb2c2fd14005686f0",
+"ham": "ucuz toplu evlilik törenleri",
+"tahmin": "ucuz toplu evlilik törenleri",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffe6fb2c2fd14005686f3",
+"ham": "hıtabet",
+"tahmin": "hıtabet",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 0.0
+},
+{
+"id": "572ffe6fb2c2fd14005686f1",
+"ham": "maliyet bakımından yüksek çeyiz taleplerinden kaçınmak",
+"tahmin": "maliyet bakımından yüksek çeyiz taleplerinden kaçınmak",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffee1947a6a140053cf14",
+"ham": "hukuk ve felsefe",
+"tahmin": "hukuk ve felsefe",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffee1947a6a140053cf15",
+"ham": "Tüm Hindistan Müslüman Birliği",
+"tahmin": "Tüm Hindistan Müslüman Birliği",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffee1947a6a140053cf17",
+"ham": "Ana akım Hint milliyetçiliği ve laik Hint Ulusal Kongresi",
+"tahmin": "Ana akım Hint milliyetçiliği ve laik Hint Ulusal Kongresi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffee1947a6a140053cf16",
+"ham": "1908",
+"tahmin": "1908",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "572ffee1947a6a140053cf18",
+"ham": "İslam’da Dini Düşüncenin Yeniden Yapılandırılması",
+"tahmin": "İslam’da Dini Düşüncenin Yeniden Yapılandırılması",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302700a23a5019007fce89",
+"ham": "İslamcı",
+"tahmin": "İslamcı",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302700a23a5019007fce8a",
+"ham": "Hassan al-Turabi",
+"tahmin": "Hassan al-Turabi",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302700a23a5019007fce8b",
+"ham": "Ulusal İslami Cephe",
+"tahmin": "Ulusal İslami Cephe",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302700a23a5019007fce8c",
+"ham": "İslamcı bankacılık sistemlerinden gelen para ile özellikle de Suudi Arabistan ile bağlantıları",
+"tahmin": "İslamcı bankacılık sistemlerinden gelen para ile özellikle de Suudi Arabistan ile bağlantıları",
+"em": 0.0,
+"f1": 0.6666666666666666,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302700a23a5019007fce8d",
+"ham": "üniversiteye ve askeri akademiye",
+"tahmin": "üniversiteye ve askeri akademiye",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302bd0b2c2fd14005689db",
+"ham": "radikal militan",
+"tahmin": "radikal militan",
+"em": 0.0,
+"f1": 0.5714285714285715,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302bd0b2c2fd14005689dc",
+"ham": "Daeş",
+"tahmin": "Daeş",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302bd0b2c2fd14005689de",
+"ham": "on milyon",
+"tahmin": "on milyon",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+},
+{
+"id": "57302bd0b2c2fd14005689df",
+"ham": "Metinde cevap yok.",
+"tahmin": "Metinde cevap yok.",
+"em": 0.0,
+"f1": 0.0,
+"em_kesme": 0.0,
+"ret": 1.0,
+"metinde": 0.0
+},
+{
+"id": "57302bd0b2c2fd14005689dd",
+"ham": "bir halifelik",
+"tahmin": "bir halifelik",
+"em": 1.0,
+"f1": 1.0,
+"em_kesme": 1.0,
+"ret": 0.0,
+"metinde": 1.0
+}
+]
+}

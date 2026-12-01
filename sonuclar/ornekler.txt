@@ -1,0 +1,152 @@
+===== altin =====
+soru: Kim geldiğinde orijinal viking yerleşimcilerine ortak bir kimlik vermiştir?
+  gercek: Rollo
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Rollo'
+soru: Sky Digital faaliyete geçirildiğinde hangi uydu kullanılmıştır?
+  gercek: Astra 2A
+  bert: 'Astra 2A'
+  1.7B sifir: 'Astra 2A'
+  1.7B qlora: 'Astra 2A'
+soru: Alıcılar küçük boyuttaki kompaktlardan yakınınca, Toyota'nın sunduğu daha büyük arabalardan birini belirtin?
+  gercek: Toyota Corona Mark II
+  bert: 'Toyota Corona Mark II, Toyota Cressida, Mazda 616 ve Datsun 810'
+  1.7B sifir: 'Toyota Corona Mark II, Toyota Cressida, Mazda 616 ve Datsun 810'
+  1.7B qlora: 'Toyota Corona Mark II'
+soru: Amazon'da tipik bir yılda kaç ton karbon emilir?
+  gercek: 1,5 gigaton
+  bert: '1,5 gigaton'
+  1.7B sifir: '1,5 gigaton'
+  1.7B qlora: '1,5 gigaton'
+soru: 41 otobanının batısında hangi mahalle bulunmaktadır?
+  gercek: Batı Yakası
+  bert: 'Nielsen Bulvarı'
+  1.7B sifir: '41 otobanının batısında bulunmaktadır.'
+  1.7B qlora: "Fresno'nun Batı Yakası"
+soru: Internet2 kimle ortaklığa girmiştir?
+  gercek: yepyeni bir ulusal ağ lanse etmek için Level 3 Communications ile bir ortaklığa girdiğini duyurmuştur
+  bert: ''
+  1.7B sifir: 'Level 3 Communications ile bir ortaklığa girmiştir.'
+  1.7B qlora: 'Level 3 Communications'
+soru: Goldenson'ın birleşme planına göre, yeni kuruluşun adı ne olacaktı?
+  gercek: ABC-DuMont
+  bert: 'DuMont Televizyon Ağı'
+  1.7B sifir: 'ABC-DuMont'
+  1.7B qlora: 'ABC-DuMont'
+soru: Bir eczane teknisyeninin ne tür sorumlulukları olabilir?
+  gercek: eczane departmanını ve eczane uygulamalarındaki uzmanlık alanlarını yönetme
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Ne tür sözleşmelerde müteahhite performans koşulu getirilir ve müteahhit bu performans koşuluna bağlı kalarak projeyi tasarımdan inşaata kadar üstlenmek zorundadır?
+  gercek: “Tasarla inşa et” sözleşmesi
+  bert: 'Tasarla inşa et” sözleşmesi'
+  1.7B sifir: 'Tasarla inşa et sözleşmesi.'
+  1.7B qlora: '“Tasarla inşa et”'
+soru: Harvard yönetimi, baskıya cevap olarak Güney Afrika'daki varlıklarını ne kadar düşürdü?
+  gercek: 230 milyon
+  bert: '400 milyon dolardan 230 milyon dolara'
+  1.7B sifir: '230 milyon dolardan'
+  1.7B qlora: '230 milyon'
+soru: Doktor seyahatlerinde genellikle yanına ne tür varlıklar alır?
+  gercek: insandır
+  bert: 'bir veya daha fazla yoldaş'
+  1.7B sifir: 'Doktor seyahatlerinde genellikle yanına Dalekekler, Siberadam ve başka bir hain Zaman Lordu olan Üstat da dahil olmak üzere pek çok tekrarlayan düşman kaz'
+  1.7B qlora: 'Dalekekler, Siberadam ve başka bir hain Zaman Lordu'
+soru: Hangi Microsoft CEOsu aynı zamanda Chicago Üniversitesi'nin bir mezunudur?
+  gercek: Satya Nadella
+  bert: 'Satya Nadella'
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Sera etkisinin ne kadarı karbondioksit kaynaklıdır?
+  gercek: yarısından fazlasından
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'yarısından fazla'
+soru: 1’den büyük olan, 3 veya daha fazla sayıya bölünebilen sayılara ne ad verilir?
+  gercek: bileşik sayı
+  bert: ''
+  1.7B sifir: 'Bileşik sayı'
+  1.7B qlora: 'bileşik sayı'
+soru: Kuzey Denizi seviyesi son soğuk fazda bugün olduğundan daha ne kadar düşüktü?
+  gercek: 120 m
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: '120 m'
+===== yanlis =====
+soru: Kim geldiğinde orijinal viking yerleşimcilerine ortak bir kimlik vermiştir?
+  gercek: Rollo
+  bert: ''
+  1.7B sifir: 'Fransız Protestanı'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Sky Digital faaliyete geçirildiğinde hangi uydu kullanılmıştır?
+  gercek: Astra 2A
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Alıcılar küçük boyuttaki kompaktlardan yakınınca, Toyota'nın sunduğu daha büyük arabalardan birini belirtin?
+  gercek: Toyota Corona Mark II
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Amazon'da tipik bir yılda kaç ton karbon emilir?
+  gercek: 1,5 gigaton
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: '0,62 ± 0,37'
+soru: 41 otobanının batısında hangi mahalle bulunmaktadır?
+  gercek: Batı Yakası
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Mendota'
+soru: Internet2 kimle ortaklığa girmiştir?
+  gercek: yepyeni bir ulusal ağ lanse etmek için Level 3 Communications ile bir ortaklığa girdiğini duyurmuştur
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'BSkyB'
+soru: Goldenson'ın birleşme planına göre, yeni kuruluşun adı ne olacaktı?
+  gercek: ABC-DuMont
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metodist Kilisesi'
+soru: Bir eczane teknisyeninin ne tür sorumlulukları olabilir?
+  gercek: eczane departmanını ve eczane uygulamalarındaki uzmanlık alanlarını yönetme
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'hastaların reçeteleri ve hasta güvenliği konuları ile ilgilenirken'
+soru: Ne tür sözleşmelerde müteahhite performans koşulu getirilir ve müteahhit bu performans koşuluna bağlı kalarak projeyi tasarımdan inşaata kadar üstlenmek zorundadır?
+  gercek: “Tasarla inşa et” sözleşmesi
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Harvard yönetimi, baskıya cevap olarak Güney Afrika'daki varlıklarını ne kadar düşürdü?
+  gercek: 230 milyon
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Doktor seyahatlerinde genellikle yanına ne tür varlıklar alır?
+  gercek: insandır
+  bert: 'birincil bir bayan arkadaş'
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'birincil bir bayan arkadaşlar'
+soru: Hangi Microsoft CEOsu aynı zamanda Chicago Üniversitesi'nin bir mezunudur?
+  gercek: Satya Nadella
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Sera etkisinin ne kadarı karbondioksit kaynaklıdır?
+  gercek: yarısından fazlasından
+  bert: '1,5 gigaton'
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: '1,5 gigaton'
+soru: 1’den büyük olan, 3 veya daha fazla sayıya bölünebilen sayılara ne ad verilir?
+  gercek: bileşik sayı
+  bert: ''
+  1.7B sifir: 'Bölünebilen 1’den büyük olan, 3 veya daha fazla sayıya bölünebilen sayılara **asal sayı** adı verilir.'
+  1.7B qlora: 'Metinde cevap yok.'
+soru: Kuzey Denizi seviyesi son soğuk fazda bugün olduğundan daha ne kadar düşüktü?
+  gercek: 120 m
+  bert: ''
+  1.7B sifir: 'Metinde cevap yok.'
+  1.7B qlora: 'Metinde cevap yok.'
