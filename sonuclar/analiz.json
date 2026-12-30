@@ -819,5 +819,55 @@
    "yanlis_f1": 0.02526822158874554,
    "yanlis_ret": 0.0
   }
- ]
+ ],
+ "kapali_talimat": {
+  "Qwen3-0.6B sıfır atış": {
+   "qwen06_sifir": {
+    "ret": 541,
+    "talimat_tekrari": 0,
+    "talimatsiz_ret": 0.9747747747747748
+   },
+   "ortalama": 0.9747747747747748
+  },
+  "Qwen3-1.7B sıfır atış": {
+   "qwen17_sifir": {
+    "ret": 555,
+    "talimat_tekrari": 0,
+    "talimatsiz_ret": 1.0
+   },
+   "ortalama": 1.0
+  },
+  "Qwen3-0.6B + LoRA": {
+   "qwen06_lora_s0": {
+    "ret": 474,
+    "talimat_tekrari": 4,
+    "talimatsiz_ret": 0.8468468468468469
+   },
+   "qwen06_lora_s1": {
+    "ret": 422,
+    "talimat_tekrari": 5,
+    "talimatsiz_ret": 0.7513513513513513
+   },
+   "ortalama": 0.7990990990990992
+  },
+  "Qwen3-1.7B + QLoRA": {
+   "qwen17_qlora_s0": {
+    "ret": 309,
+    "talimat_tekrari": 41,
+    "talimatsiz_ret": 0.4828828828828829
+   },
+   "qwen17_qlora_s1": {
+    "ret": 331,
+    "talimat_tekrari": 27,
+    "talimatsiz_ret": 0.5477477477477477
+   },
+   "ortalama": 0.5153153153153153
+  }
+ },
+ "token_ortalama": {
+  "qwen06_sifir": 24.44,
+  "qwen17_sifir": 14.76,
+  "qwen06_lora_s0": 6.82,
+  "qwen17_qlora_s0": 6.26
+ }
 }

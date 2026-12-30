@@ -9,7 +9,7 @@
 - **Eğitim: [SQuAD-TR](https://github.com/boun-tabi/squad-tr)** (Boğaziçi Üniversitesi TABILAB). SQuAD 2.0'ın Türkçe'ye makine çevirisi: 104.791 soru, 43.498'i cevapsız (cevabı paragrafta olmayan sorular). Çeviride cevabın yeri kayan 496 soruyu attım.
   - İçinden seed 0 ile **4.500 cevaplı + 1.500 cevapsız = 6.000 örnek** seçtim. Üç model de aynı 6.000 örnekle eğitildi.
   - İstemle birlikte 512 token'ı geçen 333 örneği atladım, yerine sıradakiler girdi.
-  - Eğitim sırasında kaybı izlemek için SQuAD-TR doğrulama kümesinden 300 örnek ayırdım.
+  - Eğitim sırasında kaybı izlemek için SQuAD-TR doğrulama kümesinden 300 örnek ayırdım. Bu küme SQuAD 2.0'ın doğrulama kümesinin çevirisi, içinde XQuAD ile ortak birkaç soru var. Bu kaybı sadece izledim, hiçbir seçimde kullanmadım.
 - **Ayar ve test: [XQuAD](https://github.com/google-deepmind/xquad)** Türkçe bölümü (240 paragraf, 1.190 soru, profesyonel çeviri). Önceki projeyle aynı bölmeyi kullandım: makaleye göre, seed 0.
   - Ayar tarafı: 24 makale, 635 soru. BERTurk'ün "cevap yok" eşiğini burada seçtim, LLM çıktılarını temizleme kuralını burada kontrol ettim.
   - Test tarafı: 24 makale, 555 soru. Sadece en sonda kullandım.
@@ -26,7 +26,7 @@ Her model aynı 555 test sorusunu dört farklı durumda cevapladı:
 | RAG | arama hattının getirdiği ilk 3 paragraf | uçtan uca sistem |
 | Yanlış paragraf | soruya benzeyen ama cevabı içermeyen paragraf | uydurma: doğru davranış "Metinde cevap yok." demek |
 
-- **Arama hattı (`arama.py`):** Önceki projenin en iyi yöntemi. multilingual-e5-base ile 240 paragraf arasından ilk 20 aday, sonra bge-reranker-v2-m3 ile yeniden sıralama. Test tarafında doğru paragraf %96,8 soruda birinci sırada, %99,5 soruda ilk 3'te.
+- **Arama hattı (`arama.py`):** Önceki projenin en iyi yöntemlerinden biri. multilingual-e5-base ile 240 paragraf arasından ilk 20 aday, sonra bge-reranker-v2-m3 ile yeniden sıralama. Test tarafında doğru paragraf %96,8 soruda birinci sırada, %99,5 soruda ilk 3'te.
 - **Yanlış paragraf:** Reranker sıralamasında, doğru paragraf dışında kalan ve cevabı (küçük harf, noktalamasız) içermeyen en üstteki paragraf. Test sorularının %66'sında bu paragraf aynı makaleden geliyor, yani konu olarak soruya çok yakın. Cevap bu paragrafta başka kelimelerle geçiyorsa model haklı olarak cevap verebilir; bu yüzden doğru reddetme oranı gerçeğinden biraz düşük görünebilir.
 
 ## Yöntemler
@@ -37,7 +37,7 @@ Her model aynı 555 test sorusunu dört farklı durumda cevapladı:
   - RAG koşulunda her paragrafı ayrı okuyup en iyi aralığı hepsinin içinden seçiyor.
 - **Qwen3 sıfır atış:** [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) ve [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B), sadece talimatla, düşünme modu kapalı. 1.7B'yi 4 GB'a sığdırmak için 4-bit (NF4) yükledim; sıfır atışta da QLoRA'da da aynı 4-bit model var.
 - **Qwen3-0.6B + LoRA ve Qwen3-1.7B + QLoRA (`llm_egitim.py`):**
-  - Bütün attention ve MLP katmanlarına LoRA: r = 16, alpha = 32, dropout 0,05. Eğitilen parametre 0.6B'de 10,1 milyon (%1,7), 1.7B'de 17,4 milyon (%1,0).
+  - Bütün attention ve MLP katmanlarına LoRA: r = 16, alpha = 32, dropout 0,05. Eğitilen parametre 0.6B'de 10,1 milyon (%1,7), 1.7B'de 17,4 milyon (%1,0); `llm_egitim.py` başlarken yazdırıyor.
   - Kayıp sadece cevap token'larında. Cevapsız sorularda hedef "Metinde cevap yok."
   - AdamW 2e-4, %5 ısınma + lineer azalma, etkin batch 16 (4 x 4 gradyan biriktirme), bf16, gradient checkpointing, 1 epoch (375 adım).
   - Kendi PyTorch döngüm. Hugging Face Trainer kullanmadım.
@@ -79,6 +79,8 @@ Test tarafı, 555 soru. İki seed ile eğitilen modellerde iki seed'in ortalamas
 
 "Yanlış paragrafta doğru reddetme" ve "kapalı kitapta reddetme" yüksek olsun istenir, "altında yanlış reddetme" düşük. Kapalı kitapta F1 bütün modellerde 0,03'ün altında, yani modeller bu soruların cevabını kendi bilgisiyle bilmiyor.
 
+Kapalı kitap sütununda modelin talimatı aynen tekrar ettiği cevaplar da reddetme sayılıyor. Onları saymayınca 1.7B QLoRA 0,577 yerine 0,515 (seed 0 / 1: 0,483 / 0,548), 0.6B LoRA 0,807 yerine 0,799 oluyor; sıfır atış modellerde değişmiyor.
+
 ![modellerin karşılaştırması](sonuclar/karsilastirma.png)
 
 **İki seed:**
@@ -103,7 +105,7 @@ Test tarafı, 555 soru. İki seed ile eğitilen modellerde iki seed'in ortalamas
 
 ![F1 ile reddetme arasındaki denge](sonuclar/denge.png)
 
-Grafikte sağ üst köşe iyi: hem doğru paragrafta cevap veriyor hem yanlış paragrafta reddediyor. Qwen3-1.7B + QLoRA, BERTurk'ün eğrisinin üstünde kalıyor. Aynı reddetme seviyesinde (yaklaşık 0,75) BERTurk'ün F1'i yaklaşık 0,52, QLoRA'nınki 0,638. Bu eğriyi test tarafında çizdim, yani karşılaştırma için; ana tablodaki eşik ayar tarafında seçildi.
+Grafikte sağ üst köşe iyi: hem doğru paragrafta cevap veriyor hem yanlış paragrafta reddediyor. Qwen3-1.7B + QLoRA, BERTurk'ün eğrisinin üstünde kalıyor. Aynı reddetme seviyesinde (yaklaşık 0,75) BERTurk'ün F1'i yaklaşık 0,52, QLoRA'nınki 0,638. Qwen3-0.6B + LoRA ise eğrinin biraz altında: 0,708 reddetmede F1'i 0,519, BERTurk'ünki yaklaşık 0,54. Bu eğriyi test tarafında çizdim, yani karşılaştırma için; ana tablodaki eşik ayar tarafında seçildi.
 
 **Soru türüne göre altın paragraf F1'i** (seed 0). Türleri soru kelimesine bakarak kabaca ayırdım:
 
@@ -142,7 +144,7 @@ Analizin geri kalanı (`sonuclar/analiz.json`), Qwen3-1.7B + QLoRA seed 0 için:
 - **QLoRA, 1.7B modeli 4 GB'a sığdırdı ve fark büyük.** Eğitimde en yüksek bellek 2,08 GB. 0.6B'den 1.7B'ye geçmek altın paragraf F1'ini yaklaşık 12 puan, RAG F1'ini 9 puan artırdı; iki seed arasındaki farktan (LLM'lerde F1'de en çok 2,4 puan) çok daha büyük.
 - **Aynı veriyle 1.7B QLoRA, BERTurk'ten iyi; ama karşılaştırma eşiğe bağlı.** BERTurk'ün eşiğini kaldırınca (hiç reddetmeyince) altın F1'i 0,616, QLoRA'nın iki seed'i 0,650 ve 0,626. Bu fark seed farkıyla aynı büyüklükte, tek başına "daha iyi" demeye yetmez. Asıl fark reddetmeyle birlikte bakınca çıkıyor: yanlış paragrafların yaklaşık %75'ini reddettiği noktada BERTurk'ün F1'i 0,52 civarında, QLoRA'nınki 0,638.
 - **BERTurk yaklaşık 40-55 kat hızlı.** Soru başına 14,5 ms'ye karşı 550-820 ms. Sadece metinden aralık çıkarmak gerekiyorsa ve yanıt süresi önemliyse BERTurk hâlâ mantıklı bir seçim. LLM'in avantajı doğruluk ve "cevap yok" davranışını aynı modelle öğrenebilmesi. Süreleri Hugging Face'in `generate` fonksiyonuyla ölçtüm; vLLM gibi bir sunucuyla LLM süreleri daha düşük olur (tahminim).
-- **İnce ayar, uydurmayı bir yerde azaltırken başka yerde artırdı.** Sıfır atış 1.7B çok temkinliydi: yanlış paragrafların %93'ünü ve kapalı kitap sorularının hepsini reddetti, ama doğru paragrafta da çok reddetti. İnce ayardan sonra doğru paragrafta reddetme %36'dan %15'e indi; bedeli, yanlış paragrafta reddetmenin %93'ten %75'e, kapalı kitapta %100'den %58'e düşmesi. Eğitimde her soruya bir paragraf eşlik ettiği için model "metin yoksa da bir şey söyle" alışkanlığı kazandı (tahminim). Eğitime metinsiz "Bilmiyorum" örnekleri eklemek bunu düzeltebilir; denemedim.
+- **İnce ayar, uydurmayı bir yerde azaltırken başka yerde artırdı.** Sıfır atış 1.7B çok temkinliydi: yanlış paragrafların %93'ünü ve kapalı kitap sorularının hepsini reddetti, ama doğru paragrafta da çok reddetti. İnce ayardan sonra doğru paragrafta reddetme %36'dan %15'e indi; bedeli, yanlış paragrafta reddetmenin %93'ten %75'e, kapalı kitapta %100'den %58'e (talimat tekrarları sayılmayınca %52'ye) düşmesi. Eğitimde her soruya bir paragraf eşlik ettiği için model "metin yoksa da bir şey söyle" alışkanlığı kazandı (tahminim). Eğitime metinsiz "Bilmiyorum" örnekleri eklemek bunu düzeltebilir; denemedim.
 - **RAG'de kayıp aramadan değil, okumadan.** Arama doğru paragrafı soruların %99,5'inde ilk 3'e getiriyor, ama QLoRA'nın F1'i altın paragrafa göre 4-5 puan düşüyor. Eğitimde modele hep tek paragraf gösterdim; birkaç alakasız paragrafla eğitmek bu farkı kapatabilir. Eğitim süresini yaklaşık 1,7 katına çıkaracağı için (tahminim) yapmadım.
 - **Türkçe'de EM sert bir ölçü.** Kesme ekini atınca QLoRA'nın EM'i 0,450'den 0,516'ya çıkıyor. "karbon" ile "karbonun" gibi kökü aynı kelimeler F1'de bile ayrı sayılıyor. Bu yüzden F1'i ana ölçü olarak okudum.
 - **İkinci eğitim burada işe yaradı.** 1.7B QLoRA'nın iki seed'i arasında altın EM'de 3,4, F1'de 2,4 puan fark var. Tek seed'le BERTurk'ün eşiksiz hali ile QLoRA arasındaki farkı olduğundan net gösterirdim.
@@ -183,6 +185,7 @@ Analizin geri kalanı (`sonuclar/analiz.json`), Qwen3-1.7B + QLoRA seed 0 için:
 ## Çalıştırma
 
 ```
+pip install torch --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
 python veri_indir.py
 python arama.py
@@ -201,6 +204,7 @@ python llm_degerlendir.py --model Qwen/Qwen3-1.7B --dort_bit --adapter qwen17_ql
 python analiz.py
 ```
 
+- İlk satır PyTorch'un ekran kartı (CUDA) sürümünü kuruyor; Windows'ta sadece `requirements.txt` ile kurulunca işlemci sürümü geliyor. `arama.py`, `llm_egitim.py`, `llm_degerlendir.py` ve `bert_qa.py` ekran kartı olmadan çalışmıyor.
 - Ayar tarafı için `--taraf ayar --kosullar altin,yanlis,kapali`, hız için `--hiz 100` (LoRA'yı birleştirmek için ayrıca `--birlestir`) ekleniyor.
 - Eğitim ve değerlendirmeyi aynı anda çalıştırmayın; 4 GB'lık kartta ikisi birden sığmıyor.
 - Modeller ilk çalıştırmada Hugging Face'ten iniyor: Qwen3-0.6B 1,5 GB, Qwen3-1.7B 4,1 GB. LoRA ağırlıkları (40 MB ve 70 MB) ve BERTurk modelleri (her biri yaklaşık 440 MB) `model/` klasörüne kaydediliyor; lisans yüzünden GitHub'a koymadım.
@@ -211,5 +215,5 @@ python analiz.py
 Kod MIT.
 
 - **SQuAD-TR:** CC BY-NC-ND 4.0 (ticari olmayan kullanım, türetme yok). Bu yüzden veriyi ve bu veriyle eğitilmiş LoRA ağırlıklarını repoya koymadım; veri `veri_indir.py` ile kaynağından indiriliyor. Boğaziçi'nin TULAP kaydında lisans CC BY-SA 4.0 yazıyor, ben daha kısıtlı olanı esas aldım.
-- **XQuAD:** CC BY-SA 4.0, veriyi repoya koymadım.
+- **XQuAD:** CC BY-SA 4.0, veriyi repoya koymadım. Sadece `sonuclar/ornekler.txt`'deki sorular ve cevaplar ile `sonuclar/` altındaki tahminlerde metinden aynen alınan cevaplar XQuAD'dan alıntı, onlar da CC BY-SA 4.0.
 - **Modeller:** Qwen3 Apache-2.0, BERTurk MIT, multilingual-e5 MIT, bge-reranker-v2-m3 Apache-2.0.

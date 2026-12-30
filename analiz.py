@@ -3,8 +3,9 @@ import re
 
 import matplotlib.pyplot as plt
 import numpy as np
+from transformers import AutoTokenizer
 
-from veri import KLASOR, kucuk, normal, puanla, xquad_yukle
+from veri import KLASOR, istem, kucuk, normal, puanla, xquad_yukle
 
 SONUC = KLASOR / "sonuclar"
 MODELLER = [
@@ -111,6 +112,28 @@ def analiz(sorular, paragraflar):
                            "sadece_qwen17_qlora": sum(q[i] and not b[i] for i in b),
                            "ikisi_yanlis": sum(not b[i] and not q[i] for i in b)}
     return sonuc
+
+
+def kapali_talimat():
+    # model talimati aynen tekrar edince icindeki "Bilmiyorum" yuzunden reddetme sayiliyor, onlari ayiriyorum
+    talimat = istem("", []).split("\n")[0]
+    sonuc = {}
+    for etiket, adlar in MODELLER[1:]:
+        r = {}
+        for ad in adlar:
+            d = detay(ad)["kapali"]
+            ret, tekrar = int(sum(x["ret"] for x in d)), sum(x["tahmin"] == talimat for x in d)
+            r[ad] = {"ret": ret, "talimat_tekrari": tekrar, "talimatsiz_ret": (ret - tekrar) / len(d)}
+        r["ortalama"] = float(np.mean([v["talimatsiz_ret"] for v in r.values()]))
+        sonuc[etiket] = r
+    return sonuc
+
+
+def token_ortalama():
+    # hiz olcumundeki 100 soru (ilk 5 isinma), bitis token'i dahil; iki qwen3'un tokenizer'i ayni
+    tok = AutoTokenizer.from_pretrained("Qwen/Qwen3-0.6B")
+    return {ad: float(np.mean([len(tok(x["ham"], add_special_tokens=False).input_ids) + 1 for x in detay(ad)["altin"][5:105]]))
+            for ad in ["qwen06_sifir", "qwen17_sifir", "qwen06_lora_s0", "qwen17_qlora_s0"]}
 
 
 def ornekler(sorular, paragraflar):
@@ -236,7 +259,8 @@ def main():
     ornekler(test, paragraflar)
     grafik(tablo)
     denge_grafigi(tablo, egri)
-    (SONUC / "analiz.json").write_text(json.dumps({"tablo": tablo, "analiz": a, "bert_egri": egri},
+    (SONUC / "analiz.json").write_text(json.dumps({"tablo": tablo, "analiz": a, "bert_egri": egri,
+                                                   "kapali_talimat": kapali_talimat(), "token_ortalama": token_ortalama()},
                                                   ensure_ascii=False, indent=1), encoding="utf-8")
 
 
